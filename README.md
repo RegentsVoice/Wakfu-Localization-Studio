@@ -91,4 +91,4 @@ Wakfu Localization Studio является независимым сторонн
 
 ---
 
-**Wakfu Localization Studio** — независимый проект сообщества.
+**Wakfu Localization Studio** — независимый проект сообщества by Regent'sVoice
